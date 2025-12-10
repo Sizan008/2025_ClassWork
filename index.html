@@ -1,0 +1,59 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>News Portal - BSSE 1531</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>News Portal</h1>
+    <div id="auth">
+      <label>Login as: <select id="userSelect"></select></label>
+      <span id="loggedIn"></span>
+      <button id="logoutBtn">Logout</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="newsListSection">
+      <div class="controls">
+        <button id="createBtn">Create News</button>
+        <input id="searchInput" placeholder="Search by title...">
+      </div>
+      <ul id="newsList"></ul>
+    </section>
+
+    <section id="editorSection" class="hidden">
+      <h2 id="editorTitle">Create News</h2>
+      <form id="newsForm">
+        <input id="newsId" type="hidden">
+        <label>Title: <input id="title" required></label>
+        <label>Body: <textarea id="body" rows="6" required></textarea></label>
+        <div class="formActions">
+          <button type="submit">Save</button>
+          <button type="button" id="cancelEdit">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="detailSection" class="hidden">
+      <button id="backToList">← Back</button>
+      <h2 id="detailTitle"></h2>
+      <p id="detailBody"></p>
+      <p>Author: <span id="detailAuthor"></span></p>
+      <div id="comments">
+        <h3>Comments (<span id="commentsCount">0</span>)</h3>
+        <ul id="commentsList"></ul>
+        <div id="addComment">
+          <textarea id="commentText" rows="3" placeholder="Write a comment..."></textarea>
+          <button id="addCommentBtn">Add Comment</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

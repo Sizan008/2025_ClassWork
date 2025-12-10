@@ -1,0 +1,12 @@
+{
+  "name": "news-portal-1531",
+  "version": "1.0.0",
+  "description": "Simple News Portal (Frontend + json-server mock backend)",
+  "scripts": {
+    "start:api": "json-server --watch db.json --port 3000",
+    "start:static": "npx serve . -l 5500",
+    "start": "concurrently \"npm run start:api\" \"npm run start:static\""
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
